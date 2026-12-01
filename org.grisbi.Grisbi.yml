@@ -71,6 +71,8 @@ modules:
           type: anitya
           project-id: 7309
           url-template: https://github.com/libofx/libofx/archive/refs/tags/$version.tar.gz
+      - type: patch
+        path: libofx-pr106.patch
 
   - name: grisbi
     buildsystem: autotools
