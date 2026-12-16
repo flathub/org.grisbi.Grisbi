@@ -78,8 +78,8 @@ modules:
     buildsystem: autotools
     sources:
       - type: archive
-        url: http://downloads.sourceforge.net/project/grisbi/grisbi%20stable/3.0.x/3.92.1/grisbi-3.92.1.tar.xz
-        sha256: e7998f314a942524dffdd8ccfdf3854d4d94862e20a711e5eb8d12b591be84b6
+        url: http://downloads.sourceforge.net/project/grisbi/grisbi%20stable/3.0.x/3.92.2/grisbi-3.92.2.tar.xz
+        sha256: 0b8d99774d3c7f62d3cdcc1529e5929e7f5c647c8d3b6ee751770373ba66db51
         x-checker-data:
           type: anitya
           project-id: 8916
